@@ -1,0 +1,13 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; padding: 0; }
+.header { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; background: #0b5; color: #fff; }
+.header h1 { margin: 0; font-size: 18px; }
+.table-area { padding: 20px; }
+.controls { margin-bottom: 12px; display: flex; gap: 8px; }
+.products-table { width: 100%; border-collapse: collapse; }
+.products-table th, .products-table td { border: 1px solid #eee; padding: 8px; text-align: left; }
+.label { padding: 4px 8px; border-radius: 4px; color: #fff; display: inline-block; }
+.green { background: #28a745; }
+.red { background: #dc3545; }
+.sidebar { position: fixed; right: 0; top: 0; width: 360px; height: 100%; background: #fff; box-shadow: -4px 0 12px rgba(0,0,0,0.08); padding: 12px; overflow: auto; }
+.history-table { width: 100%; border-collapse: collapse; }
+.history-table th, .history-table td { border: 1px solid #eee; padding: 6px; }
